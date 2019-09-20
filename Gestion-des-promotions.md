@@ -16,4 +16,4 @@
 
 # Pour le bonus du sprint - Scheduler
 
-* En tant que gestion des promotions, nous voulons pouvoir envoyer une requête différée grâce au scheduler et à la clock mis en place par le socle technique.
+* En tant que gestion des promotions, nous voulons pouvoir programmer une requête récurrente afin de mettre à jour le catalogue produit que nous stockons en local.
