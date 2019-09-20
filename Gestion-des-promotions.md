@@ -7,12 +7,12 @@
 # Pour le sprint
 
 * En tant que gestion des promotions, nous voulons récupérer le catalogue de produit, afin de pouvoir le stocker en local dans notre base de données. Nous appellerons la route http://catalogueproduit/api/data pour récupérer les données nécessaires.
-* Notes : Nous discuterons avec le PO de Catalogue produit afin de connaître la structure du Json et ainsi établir notre base de données.
-* Critères d'acceptations : Les données stockées dans notre base de données sont conformes et peuvent être renvoyées après demande et mise en place d’un accès.
+   * Notes : Nous discuterons avec le PO de Catalogue produit afin de connaître la structure du Json et ainsi établir notre base de données.
+   * Critères d'acceptations : Les données stockées dans notre base de données sont conformes et peuvent être renvoyées après demande et mise en place d’un accès.
 
 * En tant que gestion des promotions, nous voulons récupérer les données client de CRM, afin de pouvoir les stocker dans notre base de données. Nous appellerons la route http://crm/api/data pour récupérer les données nécessaires.
-* Notes : Nous discuterons avec le PO de CRM afin de connaître la structure du Json et ainsi établir notre base de données.
-* Critères d'acceptations : Les données stockées dans notre base de données sont conformes et peuvent être renvoyées après demande et mise en place d’un accès.
+   * Notes : Nous discuterons avec le PO de CRM afin de connaître la structure du Json et ainsi établir notre base de données.
+   * Critères d'acceptations : Les données stockées dans notre base de données sont conformes et peuvent être renvoyées après demande et mise en place d’un accès.
 
 # Pour le bonus du sprint - Scheduler
 
